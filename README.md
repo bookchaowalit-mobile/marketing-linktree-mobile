@@ -44,7 +44,7 @@ toolchain). See [docs/UPGRADE-PLAN.md](docs/UPGRADE-PLAN.md).
 ## Tech Stack
 
 - **UI:** SwiftUI (iOS 17+ / macOS 14+)
-- **Language:** Swift 5.10 (`swift-tools-version: 5.10`, Xcode 15.4 in CI)
+- **Language:** Swift 5.10 (`swift-tools-version: 5.10`, Xcode 16.4 in CI)
 - **Tests:** XCTest via SwiftPM
 
 ## Getting Started
@@ -57,7 +57,7 @@ open Package.swift  # opens in Xcode 15+
 
 CI (`.github/workflows/build.yml`, fail-closed):
 
-1. `build` — macOS 14, `xcode-select` Xcode 15.4 (Swift 5.10), `swift build`, `swift test`
+1. `build` — macOS 15, `xcode-select` Xcode 16.4 (Swift 6.1), `swift build`, `swift test`
 2. `security` — shared `security.yml` (gitleaks, Semgrep, OSV-Scanner, Trivy) from
    `bookchaowalit/platform-ci-workflows` v1.1.1, pinned by SHA
 
